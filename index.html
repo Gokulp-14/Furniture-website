@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Furniture Project</title>
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- icon -->
+    <link
+      rel="icon"
+      href=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWEt4-YSXfPm9VlKsY4nupqOGTqmu5kKQL9U2RHOiYSw&s=10"
+    />
+    <!-- font awsome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <nav class="navbar">
+      <a class="brand" href="">
+        <i class="fa-solid fa-couch"></i>
+        <h3 class="brandName">FURNITURE</h3>
+      </a>
+      <input type="checkbox" id="check" />
+      <label for="check" class="icons">
+        <!-- menu -->
+        <i id="menuIcon" class="fa-solid fa-bars"></i>
+        <!-- cancel -->
+       <i id="cancelIcon" class="fa-solid fa-x"></i>
+      </label>
+      <!-- navlinks -->
+      <ul class="navlinks">
+        <li class="links"><a href="#home"target="_blank" class="link">HOME</a></li>
+        <li class="links"><a href="#products" target="_blank" class="link">PRODUCT</a></li>
+        <li class="links"><a href="#about" target="_blank" class="link">ABOUT</a></li>
+        <li class="links"><a href="#contact" target="_blank" class="link">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- hero -->
+    <section id="home" class="hero">
+      <!-- text content -->
+      <div class="heroText">
+       <h2 class="heroTitle">Modern Furniture For Home</h2>
+        <p class="heroPara">Discover stylish and comfortable furniture</p>
+        <button class="heroButton">Shop now</button>
+      </div>
+      <!-- image content -->
+      <div class="heroImage">
+        <img
+          class="furnitureImage"
+          src="./images/Modern Tranquil Living Room.png"
+          alt="no image"
+        />
+      </div>
+    </section>
+
+      <!-- product -->
+<section id="products" class="products">
+  <h1 class="productHead">OUR PRODUCTS</h1>
+  <div class="productContainer">
+
+    <!-- card1 -->
+    <div class="card">
+      <img class="cardImg" src="./images/black.jfif" alt="Black chair" />
+      <h3 class="productName">Chair</h3>
+      <p class="price">₹175</p>
+      <button class="productButton">Buy Now</button>
+    </div>
+
+    <!-- card2 -->
+    <div class="card">
+      <img class="cardImg" src="./images/ofwhite.jfif" alt="Off-white sofa" />
+      <h3 class="productName">white Sofa</h3>
+      <p class="price">₹100</p>
+      <button class="productButton">Buy Now</button>
+    </div>
+
+    <!-- card3 -->
+    <div class="card">
+      <img class="cardImg" src="./images/orange.jfif" alt="Orange sofa" />
+      <h3 class="productName">Orange Sofa</h3>
+      <p class="price">₹100</p>
+      <button class="productButton">Buy Now</button>
+    </div>
+
+    <!-- card4 -->
+    <div class="card">
+      <img class="cardImg" src="./images/yellow.png" alt="Yellow sofa" />
+      <h3 class="productName">Yellow Sofa</h3>
+      <p class="price">₹150</p>
+      <button class="productButton">Buy Now</button>
+    </div>
+
+    <!-- card5 -->
+    <div class="card">
+      <img class="cardImg" src="./images/red.png" alt="Red sofa" />
+      <h3 class="productName">Red Sofa</h3>
+      <p class="price">₹200</p>
+      <button class="productButton">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+    <!--banner -->
+    <section id="about" class="about">
+      <h2 class="aboutHead">ABOUT US</h2>
+        <p class="aboutPara">
+          Welcome to WoodNest Furniture, Upgrade Your Home with Our Furniture Piece . We believe that furniture is more than just a piece of decoration it creates a comfortable and beautiful living space. Our goal is to provide high-quality, stylish, and durable furniture that suits every home.
+        </p>
+
+        <button class="aboutButton">Learn More</button>
+      </h2>
+    </section>
+
+    <!-- footer -->
+<section id="contact" class="footer">
+
+  <div class="contact">
+    <h4 class="contactHead">Contact Us</h4>
+    <h4 class="contactNum"><i class="fa-solid fa-phone"></i> +91 234567890</h4>
+    <p class="contactEmail"><i class="fa-regular fa-envelope"></i> info@furniture.com</p>
+
+    <div class="socialIcons">
+      <a class="iconLink" href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+      <a class="iconLink" href="https://x.com/i/jf/onboarding/web?mode=login&redirect_after_lo=" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+      <a class="iconLink" href="https://www.instagram.com/accounts/log_in/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="subscribe">
+    <h2 class="subHead">Join us</h2>
+    <div class="subForm">
+      <input class="subInput" type="email" placeholder="Enter your email" required />
+      <button class="subButton">Join</button>
+    </div>
+  </div>
+
+</section>
+
+    <p class="footerPara">© Designed by Gokul... All rights reserved.</p>
+
+  </body>
+</html>
