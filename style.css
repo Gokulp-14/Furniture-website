@@ -197,8 +197,8 @@ body {
 .aboutButton {
     font-size: 20px;
     padding: 10px 20px;
-    color: white;
-    background-color: rgb(1, 2, 1);
+    color: rgb(0, 0, 0);
+    background-color: rgb(207, 214, 207);
     border-radius: 10px;
     border: none;
     cursor: pointer;
@@ -232,14 +232,33 @@ body {
     gap: 20px;
 }
 
+.subscribe {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 30px;
+    gap: 10px;
+}
+
 .subHead {
     font-size: 20px;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
+}
+
+.subForm {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .subInput {
+    display: flex;
+    flex-direction: column;
     padding: 10px;
-    width: 250px;
+    width: 200px;
+    max-width: 100%;
+    box-sizing: border-box;
     border-radius: 10px;
     border: none;
 }
@@ -332,4 +351,56 @@ html {
         gap: 20px;
         margin-top: 20px;
     }
+
+    .subscribe {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .subInput {
+        width: 100%;
+        max-width: none;
+    }
+
+    .footer {
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 5%;
+    }
+
+    .contact {
+        align-items: center;
+        text-align: center;
+    }
+
+    .contactEmail {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .socialIcons {
+        justify-content: center;
+    }
+
+    .subHead {
+        text-align: center;
+        margin-bottom: 0;
+    }
+
+    .subForm {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        max-width: 300px;
+    }
+
 }
